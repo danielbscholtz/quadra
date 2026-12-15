@@ -1,0 +1,47 @@
+# --- Secrets -------------------------------------------------------------
+# Local configuration with passwords and API keys. Never commit these.
+# Commit a .env.example with the variable names and fake values instead.
+.env
+.env.*
+!.env.example
+
+# --- Go ------------------------------------------------------------------
+# Binaries built with `go build` (the project builds into bin/).
+bin/
+*.exe
+*.test
+# Coverage reports from `go test -coverprofile`.
+*.out
+coverage.html
+# Local workspace file: it points to folders on this machine only.
+go.work
+go.work.sum
+
+# --- Node (web/ and mobile/, from Phase 4) --------------------------------
+# Installed packages: rebuilt from package-lock.json with `npm ci`.
+node_modules/
+# Build output.
+dist/
+build/
+# Logs written when npm fails.
+npm-debug.log*
+
+# --- Python (tools/simulator/, from Phase 3) -------------------------------
+# Virtual environment created by uv.
+.venv/
+# Compiled bytecode and tool caches.
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# --- macOS ---------------------------------------------------------------
+# Finder stores folder view settings in this file in every folder you open.
+.DS_Store
+
+# --- Editors -------------------------------------------------------------
+# Personal VS Code settings. Shared ones go in .vscode/settings.json on purpose.
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
